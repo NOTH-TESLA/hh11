@@ -239,6 +239,30 @@
     "total_size": 6140591333,
     "created_at": 1797659751160
   },
+  "35769831": {
+    "type": "group",
+    "files": [
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJkyWsmbplcTv3rC9zVnArLbGDDl3B0AAJxJgAC-Fw5UdK2M-iPFDYqPQQ",
+        "file_size": 232750764,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S02E02.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S02E02.720p.Dubbed.mkv",
+        "created_at": 1797683657176
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJkymsmbplxRq2KpRHZ55OTF1vhQceZAAJyJgAC-Fw5UcUXR01V65gpPQQ",
+        "file_size": 233244895,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S02E01.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S02E01.720p.Dubbed.mkv",
+        "created_at": 1797683657288
+      }
+    ],
+    "total_files": 2,
+    "total_size": 465995659,
+    "created_at": 1797683659964
+  },
   "37544391": {
     "type": "voice",
     "file_id": "AwACAgUAAxkBAAJgd2slf-hPIuQ4VMreo-VYt49Lhw-EAAKBKAACSUspVWG6k6rThY7xPQQ",
