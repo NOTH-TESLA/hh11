@@ -71,6 +71,70 @@
     "total_size": 2670490932,
     "created_at": 1797624174938
   },
+  "32341373": {
+    "type": "group",
+    "files": [
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhZmsmHF5dWtZ_e7h3tXlqhmNNpFqXAAJCHgACDFdoUhCU63YX9Z2XPQQ",
+        "file_size": 322815661,
+        "caption": "",
+        "file_name": "[@Anime_Faarsi] Clevatess S02E03 [720p].mkv",
+        "created_at": 1797659743228
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhZ2smHF6bmw7IsN4_FKkGtHzIPmoXAAI6IgACFGHYUiJSR0MMS0NqPQQ",
+        "file_size": 324688541,
+        "caption": "",
+        "file_name": "‌ ‌ [@Anime_Faarsi] Clevatess.S02E04.720p.mkv",
+        "created_at": 1797659743338
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhaGsmHF5-qbXyim9H3Za2tqJyeiZXAAI8IgACFGHYUn0pRGi_Ww8lPQQ",
+        "file_size": 323637792,
+        "caption": "",
+        "file_name": "‌ [@Anime_Faarsi] Clevatess.S02E05.720p.mkv",
+        "created_at": 1797659743447
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhaWsmHF459_BXJxai3pqt4EPScNvOAAI7IgACFGHYUuVjDkEPzNJBPQQ",
+        "file_size": 323372304,
+        "caption": "",
+        "file_name": "‌ ‌ [@Anime_Faarsi] Clevatess.S02E06.720p.mkv",
+        "created_at": 1797659743555
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhamsmHF4CsrorMp2uT505Eh-0DgABkAACRSMAAgOgAVOQ4Tg5Z7BiGD0E",
+        "file_size": 323359634,
+        "caption": "",
+        "file_name": "[@Anime_Faarsi] Clevatess.S02E07.720p.mkv",
+        "created_at": 1797659743667
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJha2smHF5RWNzQ6XHASkcNYnbmVEZ0AAJGIwACA6ABU6-Ie9NSAAGfBT0E",
+        "file_size": 321297288,
+        "caption": "",
+        "file_name": "[@Anime_Faarsi] Clevatess.S02E08.720p.mkv",
+        "created_at": 1797659743777
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJhbGsmHF7AjCLlTOUCpGrsc-mWeN-iAALaKwACw7IgUxSi9EzSnGQlPQQ",
+        "file_size": 324289051,
+        "caption": "",
+        "file_name": "[@Anime_Faarsi] Clevatess S02E09 720p.mkv",
+        "created_at": 1797659743887
+      }
+    ],
+    "total_files": 7,
+    "total_size": 2263460271,
+    "created_at": 1797659751160
+  },
   "37544391": {
     "type": "voice",
     "file_id": "AwACAgUAAxkBAAJgd2slf-hPIuQ4VMreo-VYt49Lhw-EAAKBKAACSUspVWG6k6rThY7xPQQ",
