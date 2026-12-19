@@ -220,14 +220,6 @@
       },
       {
         "type": "document",
-        "file_id": "BQACAgQAAxkBAAJhi2smHKKXIyP9EUv_5S3hj4YBlXnSAALZIQACYRG5UGw1Gm-Z5WWYPQQ",
-        "file_size": 322346912,
-        "caption": "",
-        "file_name": "[@Anime_Faarsi] Clevatess.S02E12.720p.mkv",
-        "created_at": 1797659812436
-      },
-      {
-        "type": "document",
         "file_id": "BQACAgQAAxkBAAJhjGsmHKKqCqB9FqYIbBXcI-oOV8kyAALaIQACYRG5UN1NkY0YU1RMPQQ",
         "file_size": 321901564,
         "caption": "",
@@ -235,8 +227,8 @@
         "created_at": 1797659812550
       }
     ],
-    "total_files": 20,
-    "total_size": 6462938245,
+    "total_files": 19,
+    "total_size": 6140591333,
     "created_at": 1797659751160
   },
   "37544391": {
