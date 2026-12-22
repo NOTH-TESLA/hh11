@@ -25,8 +25,8 @@
       "language_code": "fa",
       "is_bot": false,
       "first_seen": "2026-12-22T11:23:51.151Z",
-      "last_seen": "2026-12-22T11:29:43.638Z",
-      "starts": 6,
+      "last_seen": "2026-12-22T11:29:49.747Z",
+      "starts": 7,
       "banned": true,
       "ban_reason": "مسدود توسط مدیر",
       "banned_at": "2026-12-22T11:26:40.487Z",
@@ -35,5 +35,5 @@
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-22T11:29:43.638Z"
+  "updated_at": "2026-12-22T11:29:49.747Z"
 }
