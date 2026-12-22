@@ -160,8 +160,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "7338282501": {
+      "id": 7338282501,
+      "first_name": ".",
+      "last_name": "",
+      "username": "",
+      "language_code": "en",
+      "is_bot": false,
+      "first_seen": "2026-12-22T23:03:34.007Z",
+      "last_seen": "2026-12-22T23:03:34.007Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-22T23:02:14.299Z"
+  "updated_at": "2026-12-22T23:03:34.007Z"
 }
