@@ -1,11 +1,419 @@
 {
-  "69877036": {
-    "type": "document",
-    "file_id": "BQACAgQAAxkBAAJnbGsqHzjK-1DTiGRSq60JdkR6wX6zAAJbJAACrPxQUeTOqliHEpeYPQQ",
-    "file_size": 337776318,
-    "caption": "[@Anime_Faarsi] Fool.Night.S01E12.720p.Dubbed.mkv",
-    "file_name": "[@Anime_Faarsi] Fool.Night.S01E12.720p.Dubbed.mkv",
-    "created_at": 1797935930601
+  "20178331": {
+    "type": "group",
+    "files": [
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoBmsqVDWyhZgHwKBwsu4QrKaF31ZkAAIrKwACQuwxUZKPjKhQmhpnPQQ",
+        "file_size": 233465356,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E26.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E26.720p.Dubbed.mkv",
+        "created_at": 1797936182623
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoB2sqVDXzflzxR153zTYnkvo9rdXCAAIqKwACQuwxUTdhCHdV9uTTPQQ",
+        "file_size": 233228620,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E27.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E27.720p.Dubbed.mkv",
+        "created_at": 1797936182762
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoCGsqVDU31wKNpq6YDnoXk8h2UYQQAAIuKwACQuwxUdaJCG8fp_Q9PQQ",
+        "file_size": 232972584,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E28.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E28.720p.Dubbed.mkv",
+        "created_at": 1797936182883
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoCWsqVDWnwfIxi4tNqiQnJyR7J2TUAAIvKwACQuwxUTa-PgfQAAG-ez0E",
+        "file_size": 233926617,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E29.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E29.720p.Dubbed.mkv",
+        "created_at": 1797936183003
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoCmsqVDU7Hy-xacDnedNV-yC3owf4AAKiKwACQuwxUeo1DLgqcBuaPQQ",
+        "file_size": 232622381,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E30.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E30.720p.Dubbed.mkv",
+        "created_at": 1797936183122
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoC2sqVDWPLGgcmFQoJhrKSegFxIolAAKjKwACQuwxUd2iHqa3Kv3DPQQ",
+        "file_size": 233102125,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E31.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E31.720p.Dubbed.mkv",
+        "created_at": 1797936183269
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoDGsqVDUmsJkQ9LwcMtyFKnNAiARxAAKnKwACQuwxURzC-QJlegLKPQQ",
+        "file_size": 233432100,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E32.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E32.720p.Dubbed.mkv",
+        "created_at": 1797936183403
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoDWsqVDXTarVzKvKH2BGNn8lCAAE3jwACpisAAkLsMVHNuDa8dMTi6D0E",
+        "file_size": 232951327,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E33.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E33.720p.Dubbed.mkv",
+        "created_at": 1797936183523
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoDmsqVDVEdnRHiu_RvIxoENsqCcv5AAIuJQAC-Fw5UTKma8w-1uyoPQQ",
+        "file_size": 233058827,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E34.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E34.720p.Dubbed.mkv",
+        "created_at": 1797936183644
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoD2sqVDXzrTGWalHp23YlMbIVBW_aAAItJQAC-Fw5UaPwaEwj6sGGPQQ",
+        "file_size": 233113698,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E35.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E35.720p.Dubbed.mkv",
+        "created_at": 1797936183759
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoEGsqVDXwBaiGmDt4jPDQ4ozAwqyNAAIvJQAC-Fw5Ucr2uSInIpUvPQQ",
+        "file_size": 232527999,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E36.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E36.720p.Dubbed.mkv",
+        "created_at": 1797936183875
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoEWsqVDU7xqEaCMjdGgGxWyi1BtLgAAIwJQAC-Fw5UW3kjN70-EOBPQQ",
+        "file_size": 233461869,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E37.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E37.720p.Dubbed.mkv",
+        "created_at": 1797936183997
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoEmsqVDXh_uV8J6CHtc67zyXQognSAAI0JQAC-Fw5UXk2wVRcsOayPQQ",
+        "file_size": 231676627,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E38.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E38.720p.Dubbed.mkv",
+        "created_at": 1797936184110
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoE2sqVDX-V4YVyfEs8hNt0id0KeO0AAI1JQAC-Fw5UYrk-sZFWxfaPQQ",
+        "file_size": 232715019,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E39.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E39.720p.Dubbed.mkv",
+        "created_at": 1797936184228
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoFGsqVDWtphRARLTl8P4cpwlb0BXsAAI4JQAC-Fw5UfJleF6bn8pPPQQ",
+        "file_size": 233105179,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E40.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E40.720p.Dubbed.mkv",
+        "created_at": 1797936184351
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoFWsqVDXTg9XxcrVAiaCnn4kxmNqUAAI3JQAC-Fw5UQifXJhi53SdPQQ",
+        "file_size": 232832962,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E41.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E41.720p.Dubbed.mkv",
+        "created_at": 1797936184476
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoFmsqVDVqgfVmTpTpaN7xE0UsLSpDAAJRJQAC-Fw5UXrmmVcUQ95sPQQ",
+        "file_size": 233429851,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E42.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E42.720p.Dubbed.mkv",
+        "created_at": 1797936184595
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoF2sqVDWPRHHufXKUcYbyO0WxCTNrAAJVJQAC-Fw5URNMbBdPcOPqPQQ",
+        "file_size": 232075257,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E43.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E43.720p.Dubbed.mkv",
+        "created_at": 1797936184715
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoGGsqVDXxyy3In_ygadDU7Cfpdi9YAAJYJQAC-Fw5UaAWh4Nh6XyYPQQ",
+        "file_size": 232739967,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E44.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E44.720p.Dubbed.mkv",
+        "created_at": 1797936184835
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoGWsqVDXLbeMfjvE7NZIh1tchFzCxAAJZJQAC-Fw5URmyKsUoa0s4PQQ",
+        "file_size": 233262281,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E45.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E45.720p.Dubbed.mkv",
+        "created_at": 1797936184969
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoGmsqVDV1p9jHELUHHKNsIS2jEAfGAAJmJQAC-Fw5UY8vL7RtYDNnPQQ",
+        "file_size": 232638585,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E46.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E46.720p.Dubbed.mkv",
+        "created_at": 1797936185084
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoG2sqVDXamvJmkg5X7SJDhFj4VenXAAJnJQAC-Fw5UVogMs7J0bNcPQQ",
+        "file_size": 233128519,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E47.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E47.720p.Dubbed.mkv",
+        "created_at": 1797936185197
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoHGsqVDUiXK38CCiFFPHWN0tAVoczAAJoJQAC-Fw5UVrfowAB_6o1UD0E",
+        "file_size": 233036065,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E48.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E48.720p.Dubbed.mkv",
+        "created_at": 1797936185310
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoHWsqVDWkcqBS3V1OcXuEjRzesAxWAAJqJQAC-Fw5Uci59gGxpUtePQQ",
+        "file_size": 233186294,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E49.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E49.720p.Dubbed.mkv",
+        "created_at": 1797936185463
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoHmsqVDVz5NAjpFJ5eLiSxqA7zl9kAAJuJQAC-Fw5Ud_l18baUOCMPQQ",
+        "file_size": 233787992,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E50.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E50.720p.Dubbed.mkv",
+        "created_at": 1797936185579
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoH2sqVDX_3vAYeO7kGfpQLLJWW0v3AAJxJQAC-Fw5USo8shzoiG6TPQQ",
+        "file_size": 232514800,
+        "caption": "[@Anime_Faarsi] Beyblade Burst.S01E51.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade Burst.S01E51.720p.Dubbed.mkv",
+        "created_at": 1797936185695
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoIGsqVDU0p3dsdvFF1GsTx315i00jAAIsJQACOuQwUfobIX8HzGmEPQQ",
+        "file_size": 234591177,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E01.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E01.720p.Dubbed.mkv",
+        "created_at": 1797936185820
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoIWsqVDX0d7Y4qQ14Ca3UNKNygzA2AAItJQACOuQwUWyyyGfEvV9lPQQ",
+        "file_size": 234591177,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E02.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E02.720p.Dubbed.mkv",
+        "created_at": 1797936185941
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoImsqVDXiDkzEHHGMwW-IXte_D6x9AAIuJQACOuQwUTMK-DzrrbuyPQQ",
+        "file_size": 233908225,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E03.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E03.720p.Dubbed.mkv",
+        "created_at": 1797936186054
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoI2sqVDVX8pD0v_wOuDn8IIs19KIxAAIvJQACOuQwUVXqjLPx_Ku-PQQ",
+        "file_size": 233847816,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E04.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E04.720p.Dubbed.mkv",
+        "created_at": 1797936186172
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoJGsqVDWaTt85EF_S6J1lX8ig2CjmAAIwJQACOuQwUVPceyGpvleBPQQ",
+        "file_size": 234380388,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E05.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E05.720p.Dubbed.mkv",
+        "created_at": 1797936186289
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoJWsqVDXgXdRV63nALPZTIz-2SKxoAAKcJQACOuQwUXuw8s0T1LbIPQQ",
+        "file_size": 233743920,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E06.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E06.720p.Dubbed.mkv",
+        "created_at": 1797936186404
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoJmsqVDWRvtsEJNblJgUROwTjswMgAAKfJQACOuQwUcrd9QSfhC-kPQQ",
+        "file_size": 233719431,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E07.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E07.720p.Dubbed.mkv",
+        "created_at": 1797936186559
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoJ2sqVDUVE5d9b0lfozOtqpBuHL5mAAKeJQACOuQwUTZqgaHfSWSQPQQ",
+        "file_size": 234617941,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E08.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E08.720p.Dubbed.mkv",
+        "created_at": 1797936186682
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoKGsqVDVrc83wB2arhPR8STv_pYoJAAKdJQACOuQwUYer_iSEAa41PQQ",
+        "file_size": 234591629,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E09.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E09.720p.Dubbed.mkv",
+        "created_at": 1797936186798
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoKWsqVDUaNC279jNUfoYjUunbdiu0AAKgJQACOuQwUeoemiwmr9nkPQQ",
+        "file_size": 233399721,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E10.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E10.720p.Dubbed.mkv",
+        "created_at": 1797936186916
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoKmsqVDW5DliQvl6zrAxU-rS0qwZnAAKqJQACOuQwUSvbWMKgBUuBPQQ",
+        "file_size": 234532250,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E11.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E11.720p.Dubbed.mkv",
+        "created_at": 1797936187031
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoK2sqVDVJ-dA_7LLU0XUMq4RgcVwaAAKrJQACOuQwUWqeb2sjm0OJPQQ",
+        "file_size": 235129666,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E12.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E12.720p.Dubbed.mkv",
+        "created_at": 1797936187142
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoLGsqVDUsoQ_A2udj4ERZXaLL55YBAAKoJQACOuQwUdeH7R_qs4kOPQQ",
+        "file_size": 234745300,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E13.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E13.720p.Dubbed.mkv",
+        "created_at": 1797936187260
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoLWsqVDWmSDPxsZjWo3inAwlSujUKAAKmJQACOuQwUeS76WoRUBHhPQQ",
+        "file_size": 234134623,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E14.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E14.720p.Dubbed.mkv",
+        "created_at": 1797936187373
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoLmsqVDVXRfWsm53eXMeycs0gKh76AAKnJQACOuQwURANi8E6kyW-PQQ",
+        "file_size": 234653663,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E15.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E15.720p.Dubbed.mkv",
+        "created_at": 1797936187488
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoL2sqVDU_7t5Up_-iYDOwipYFbWqLAAKwJQACOuQwUaGMMvADRoKEPQQ",
+        "file_size": 233820307,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E16.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E16.720p.Dubbed.mkv",
+        "created_at": 1797936187604
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoMGsqVDW7Lnwj1QwlzIreylhZ-uKSAAKxJQACOuQwUcApivOednAaPQQ",
+        "file_size": 233992955,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E17.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E17.720p.Dubbed.mkv",
+        "created_at": 1797936187723
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoMWsqVDUamu_62uxqZZFCWNDq2cSqAAKuJQACOuQwUVR_7Q-vhsQqPQQ",
+        "file_size": 233977482,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E18.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E18.720p.Dubbed.mkv",
+        "created_at": 1797936187840
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoMmsqVDVwy1tplW1RXaxP87612Z8lAAKyJQACOuQwUWD6H27KLGNkPQQ",
+        "file_size": 234680432,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E19.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E19.720p.Dubbed.mkv",
+        "created_at": 1797936187959
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoM2sqVDUuE9l-sWAbTN74fbS_Dx4zAAKzJQACOuQwUTLnugQbtOfHPQQ",
+        "file_size": 234209647,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E20.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E20.720p.Dubbed.mkv",
+        "created_at": 1797936188076
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoNGsqVDXeiVMG18aGM7NlPSve1NUxAAK0JQACOuQwUeca0k-FW3IdPQQ",
+        "file_size": 234376207,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E21.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E21.720p.Dubbed.mkv",
+        "created_at": 1797936188189
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoNWsqVDXMX7r4Fg0G4xMWwsCLdDKxAAK2JQACOuQwURt0LyA2at0AAT0E",
+        "file_size": 234396434,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E22.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E22.720p.Dubbed.mkv",
+        "created_at": 1797936188304
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoNmsqVDXdp9iHBYuE-pailQfJnaOGAAK3JQACOuQwUSyt_aMssZdCPQQ",
+        "file_size": 234172361,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E23.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E23.720p.Dubbed.mkv",
+        "created_at": 1797936188423
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoN2sqVDWt01oLCQ_g_5iblULh0KMwAAK4JQACOuQwUYTWPJe9iz8nPQQ",
+        "file_size": 234475051,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E24.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E24.720p.Dubbed.mkv",
+        "created_at": 1797936188540
+      },
+      {
+        "type": "document",
+        "file_id": "BQACAgQAAxkBAAJoOGsqVDVW2oxLHhtaS0rHBtvY_8iJAAK5JQACOuQwUVXiYdRDZHqKPQQ",
+        "file_size": 233953350,
+        "caption": "[@Anime_Faarsi] Beyblade.Burst.S01E25.720p.Dubbed.mkv",
+        "file_name": "[@Anime_Faarsi] Beyblade.Burst.S01E25.720p.Dubbed.mkv",
+        "created_at": 1797936188655
+      }
+    ],
+    "total_files": 51,
+    "total_size": 11914634054,
+    "created_at": 1797936198077
   },
   "26278049": {
     "type": "document",
@@ -14,6 +422,14 @@
     "caption": "",
     "file_name": "[@Anime_Faarsi] MT.Manager.v2.14.0.apk",
     "created_at": 1797675772580
+  },
+  "69877036": {
+    "type": "document",
+    "file_id": "BQACAgQAAxkBAAJnbGsqHzjK-1DTiGRSq60JdkR6wX6zAAJbJAACrPxQUeTOqliHEpeYPQQ",
+    "file_size": 337776318,
+    "caption": "[@Anime_Faarsi] Fool.Night.S01E12.720p.Dubbed.mkv",
+    "file_name": "[@Anime_Faarsi] Fool.Night.S01E12.720p.Dubbed.mkv",
+    "created_at": 1797935930601
   },
   "76443566": {
     "type": "document",
