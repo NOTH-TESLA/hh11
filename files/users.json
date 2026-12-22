@@ -32,8 +32,24 @@
       "banned_at": "2026-12-22T11:26:40.487Z",
       "vip": false,
       "vip_at": null
+    },
+    "8536655145": {
+      "id": 8536655145,
+      "first_name": "Mr",
+      "last_name": "",
+      "username": "Bensoftre",
+      "language_code": "fa",
+      "is_bot": false,
+      "first_seen": "2026-12-22T11:33:59.318Z",
+      "last_seen": "2026-12-22T11:33:59.318Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-22T11:29:56.236Z"
+  "updated_at": "2026-12-22T11:33:59.318Z"
 }
