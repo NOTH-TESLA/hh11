@@ -320,8 +320,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "5726450282": {
+      "id": 5726450282,
+      "first_name": "18᪹",
+      "last_name": "",
+      "username": "Kaiser102",
+      "language_code": "fa",
+      "is_bot": false,
+      "first_seen": "2026-12-23T14:30:58.161Z",
+      "last_seen": "2026-12-23T14:30:58.161Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-23T10:48:46.743Z"
+  "updated_at": "2026-12-23T14:30:58.161Z"
 }
