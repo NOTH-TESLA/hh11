@@ -368,8 +368,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "8236307769": {
+      "id": 8236307769,
+      "first_name": "SOLO LEVELING",
+      "last_name": "",
+      "username": "",
+      "language_code": "ru",
+      "is_bot": false,
+      "first_seen": "2026-12-23T21:51:59.375Z",
+      "last_seen": "2026-12-23T21:51:59.375Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-23T21:43:12.343Z"
+  "updated_at": "2026-12-23T21:51:59.375Z"
 }
