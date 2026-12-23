@@ -41,8 +41,8 @@
       "language_code": "fa",
       "is_bot": false,
       "first_seen": "2026-12-22T11:23:15.313Z",
-      "last_seen": "2026-12-23T06:55:10.720Z",
-      "starts": 11,
+      "last_seen": "2026-12-23T08:53:16.630Z",
+      "starts": 12,
       "banned": false,
       "ban_reason": "",
       "banned_at": null,
@@ -307,5 +307,5 @@
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-23T06:55:10.720Z"
+  "updated_at": "2026-12-23T08:53:16.630Z"
 }
