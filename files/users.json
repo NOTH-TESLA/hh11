@@ -464,8 +464,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "8231831705": {
+      "id": 8231831705,
+      "first_name": "Ahmedd",
+      "last_name": "Alskar",
+      "username": "",
+      "language_code": "de",
+      "is_bot": false,
+      "first_seen": "2026-12-24T19:11:13.429Z",
+      "last_seen": "2026-12-24T19:11:13.429Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-24T19:07:24.623Z"
+  "updated_at": "2026-12-24T19:11:13.429Z"
 }
