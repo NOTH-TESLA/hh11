@@ -33,6 +33,22 @@
       "vip": false,
       "vip_at": null
     },
+    "832033847": {
+      "id": 832033847,
+      "first_name": "Ahmad Jawad",
+      "last_name": "Rasooli",
+      "username": "AhmadJawadRasooli",
+      "language_code": "fa",
+      "is_bot": false,
+      "first_seen": "2026-12-25T19:57:11.970Z",
+      "last_seen": "2026-12-25T19:57:11.970Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
+    },
     "2048310529": {
       "id": 2048310529,
       "first_name": "𓆩 ᎷᎡ ᏞᎾᎡᎠ 𓆪",
@@ -531,5 +547,5 @@
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-25T19:26:19.425Z"
+  "updated_at": "2026-12-25T19:57:11.970Z"
 }
