@@ -601,8 +601,8 @@
       "language_code": "ru",
       "is_bot": false,
       "first_seen": "2026-12-26T12:23:05.558Z",
-      "last_seen": "2026-12-26T12:28:40.190Z",
-      "starts": 2,
+      "last_seen": "2026-12-26T13:01:24.068Z",
+      "starts": 3,
       "banned": false,
       "ban_reason": "",
       "banned_at": null,
@@ -611,5 +611,5 @@
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-26T12:28:40.190Z"
+  "updated_at": "2026-12-26T13:01:24.068Z"
 }
