@@ -592,8 +592,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "8110969365": {
+      "id": 8110969365,
+      "first_name": "Shukrona",
+      "last_name": "Shukrona",
+      "username": "",
+      "language_code": "ru",
+      "is_bot": false,
+      "first_seen": "2026-12-26T12:23:05.558Z",
+      "last_seen": "2026-12-26T12:23:05.558Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-26T07:38:35.134Z"
+  "updated_at": "2026-12-26T12:23:05.558Z"
 }
