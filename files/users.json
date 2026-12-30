@@ -832,8 +832,24 @@
       "banned_at": null,
       "vip": false,
       "vip_at": null
+    },
+    "6814160230": {
+      "id": 6814160230,
+      "first_name": "Nazanin",
+      "last_name": "",
+      "username": "mmm858456",
+      "language_code": "fa",
+      "is_bot": false,
+      "first_seen": "2026-12-30T07:13:07.379Z",
+      "last_seen": "2026-12-30T07:13:07.379Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2026-12-30T02:19:55.949Z"
+  "updated_at": "2026-12-30T07:13:07.379Z"
 }
