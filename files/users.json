@@ -113,6 +113,22 @@
       "vip": false,
       "vip_at": null
     },
+    "1530109512": {
+      "id": 1530109512,
+      "first_name": "M E",
+      "last_name": "Eliar",
+      "username": "myusernamepp",
+      "language_code": "en",
+      "is_bot": false,
+      "first_seen": "2027-01-02T09:04:18.911Z",
+      "last_seen": "2027-01-02T09:04:18.911Z",
+      "starts": 1,
+      "banned": false,
+      "ban_reason": "",
+      "banned_at": null,
+      "vip": false,
+      "vip_at": null
+    },
     "1910759149": {
       "id": 1910759149,
       "first_name": "Me",
@@ -947,5 +963,5 @@
     }
   },
   "created_at": "2026-12-22T11:23:15.313Z",
-  "updated_at": "2027-01-01T22:29:48.018Z"
+  "updated_at": "2027-01-02T09:04:18.911Z"
 }
